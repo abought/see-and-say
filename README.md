@@ -1,48 +1,39 @@
-# see-and-say
+# See and Say
 
-This template should help get you started developing with Vue 3 in Vite.
+> **WARNING**  
+> This repository is AI generated in a short session. No guarantees are provided.
 
-## Recommended IDE Setup
+An offline-capable assistive communication web app. Users with speech difficulties can tap category tiles to browse pre-written phrases, which are then read aloud using the browser's Web Speech API. Phrases and voice settings are fully customizable and stored locally on the device.
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+## Features
 
-## Recommended Browser Setup
+- Phrase categories
+- Customize with user-specified phrases (add, remove, reorder)
+- Customize voice, within limits of basic device support
+- Works offline — no server required after initial load
+- Mobile-first design
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
-
-## Type Support for `.vue` Imports in TS
-
-TypeScript cannot handle type information for `.vue` imports by default, so we replace the `tsc` CLI with `vue-tsc` for type checking. In editors, we need [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) to make the TypeScript language service aware of `.vue` types.
-
-## Customize configuration
-
-See [Vite Configuration Reference](https://vite.dev/config/).
-
-## Project Setup
+## Development
 
 ```sh
-npm install
+npm install       # Install dependencies
+npm run dev       # Start dev server with hot reload
+npm run build     # Type-check and build for production
+npm run lint      # Run oxlint + eslint (with --fix)
+npm run format    # Prettier format
+npm run type-check
 ```
 
-### Compile and Hot-Reload for Development
+## Deploying to GitHub Pages
 
-```sh
-npm run dev
-```
+A GitHub Actions workflow (`.github/workflows/deploy.yml`) builds and deploys the app automatically on every push to `main`.
 
-### Type-Check, Compile and Minify for Production
+**One-time setup required after forking:**
 
-```sh
-npm run build
-```
+1. Go to your fork's **Settings → Pages**
+2. Under **Build and deployment → Source**, select **"GitHub Actions"**
+3. Push a commit to `main` — the workflow will handle the rest
 
-### Lint with [ESLint](https://eslint.org/)
+The deployed app will be available at `https://<your-username>.github.io/<repo-name>/`.
 
-```sh
-npm run lint
-```
+> **Note:** If you rename the repository, no code changes are needed. The workflow reads the repo name at build time to set the correct base URL automatically.
